@@ -11,3 +11,4 @@
 
 /Installer/UI/Package/*.sys
 /Installer/UI/Package/*.cat
+/driver/
